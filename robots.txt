@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /you.html
+Disallow: /blue.html
+Disallow: /light.html
+
+Sitemap: https://astrolavos-shop.gr/sitemap.xml
